@@ -1,53 +1,155 @@
 {
-  "data_date": "2026-10-23",
-  "source": "【华泰固收】 可转债数据库（新）-20261023纯享版(2).xlsx",
-  "bond_count": 312,
+  "data_date": "2026-11-27",
+  "source": "【华泰固收】 可转债数据库（新）-20261127纯享版(3).xlsx",
+  "bond_count": 313,
   "stock_names_missing": 0,
-  "stock_name_missing_codes": [],
-  "stock_name_lookup_warning": "",
   "quantiles": [
     {
       "window": "2018年以来",
-      "implied_vol": 0.939,
-      "parity": 0.394,
-      "price": 0.842,
-      "ytm": 0.135,
-      "premium": 0.976
+      "implied_vol": 0.914,
+      "parity": 0.042,
+      "price": 0.975,
+      "ytm": 0.319,
+      "premium": 0.998
     },
     {
       "window": "2022年以来",
-      "implied_vol": 0.888,
-      "parity": 0.194,
-      "price": 0.715,
-      "ytm": 0.248,
-      "premium": 0.956
+      "implied_vol": 0.844,
+      "parity": 0.066,
+      "price": 0.592,
+      "ytm": 0.519,
+      "premium": 0.997
     },
     {
       "window": "滚动1年分位数",
-      "implied_vol": 0.462,
-      "parity": 0.07,
+      "implied_vol": 0.235,
+      "parity": 0,
       "price": 0.028,
-      "ytm": 0.971,
-      "premium": 0.859
+      "ytm": 1,
+      "premium": 1
     },
     {
       "window": "滚动3年分位数",
-      "implied_vol": 0.821,
-      "parity": 0.266,
-      "price": 0.594,
-      "ytm": 0.397,
-      "premium": 0.929
+      "implied_vol": 0.745,
+      "parity": 0.108,
+      "price": 0.521,
+      "ytm": 0.581,
+      "premium": 0.995
     },
     {
       "window": "滚动5年分位数",
-      "implied_vol": 0.892,
-      "parity": 0.186,
-      "price": 0.722,
-      "ytm": 0.238,
-      "premium": 0.957
+      "implied_vol": 0.847,
+      "parity": 0.064,
+      "price": 0.581,
+      "ytm": 0.528,
+      "premium": 0.997
     }
   ],
   "listings": [
+    {
+      "date": "2026-11-16",
+      "code": "118078.SH",
+      "name": "航亚转债",
+      "size": 6,
+      "first_price": 130.73,
+      "first_parity": 75.219389887171,
+      "first_premium": 73.798272222222,
+      "rating": "AA",
+      "first_turnover": 16.3415,
+      "industry": "国防军工",
+      "source_change": 37.998
+    },
+    {
+      "date": "2026-11-13",
+      "code": "123291.SZ",
+      "name": "佐力转债",
+      "size": 13.709297,
+      "first_price": 132,
+      "first_parity": 91.774562071592,
+      "first_premium": 43.830705394191,
+      "rating": "AA",
+      "first_turnover": 16.110534333015,
+      "industry": "医药生物",
+      "source_change": 32.989
+    },
+    {
+      "date": "2026-11-13",
+      "code": "127120.SZ",
+      "name": "千红转债",
+      "size": 10,
+      "first_price": 136.001,
+      "first_parity": 95.794392523364,
+      "first_premium": 41.971775609756,
+      "rating": "AA",
+      "first_turnover": 13.54945,
+      "industry": "医药生物",
+      "source_change": 37.402
+    },
+    {
+      "date": "2026-11-12",
+      "code": "127119.SZ",
+      "name": "中鼎转03",
+      "size": 19.2,
+      "first_price": 136.15,
+      "first_parity": 99.175824175824,
+      "first_premium": 37.281440443213,
+      "rating": "AA+",
+      "first_turnover": 12.771661458333,
+      "industry": "汽车",
+      "source_change": 40.499
+    },
+    {
+      "date": "2026-11-06",
+      "code": "123290.SZ",
+      "name": "申菱转债",
+      "size": 10,
+      "first_price": 132.5,
+      "first_parity": 63.849617761022,
+      "first_premium": 107.51886173528,
+      "rating": "AA",
+      "first_turnover": 12.02329,
+      "industry": "机械设备",
+      "source_change": 44.998
+    },
+    {
+      "date": "2026-11-03",
+      "code": "127118.SZ",
+      "name": "华纬转债",
+      "size": 5.75,
+      "first_price": 142.999,
+      "first_parity": 76.515151515152,
+      "first_premium": 86.889782178218,
+      "rating": "AA",
+      "first_turnover": 5.7143826086957,
+      "industry": "汽车",
+      "source_change": 42.937
+    },
+    {
+      "date": "2026-11-02",
+      "code": "123289.SZ",
+      "name": "中科转债",
+      "size": 10,
+      "first_price": 131.061,
+      "first_parity": 98.761061946903,
+      "first_premium": 32.705134408602,
+      "rating": "AA+",
+      "first_turnover": 9.30927,
+      "industry": "环保",
+      "source_change": 33
+    },
+    {
+      "date": "2026-10-27",
+      "code": "118077.SH",
+      "name": "莱特转债",
+      "size": 5.24779,
+      "first_price": 139.945,
+      "first_parity": 71.664435519857,
+      "first_premium": 95.278172478207,
+      "rating": "AA",
+      "first_turnover": 13.040727620579,
+      "industry": "电子",
+      "source_change": 41.752
+    },
     {
       "date": "2026-10-23",
       "code": "113711.SH",
@@ -59,7 +161,7 @@
       "rating": "AA-",
       "first_turnover": 7.987125,
       "industry": "基础化工",
-      "source_change": 37.928
+      "source_change": 25.935
     },
     {
       "date": "2026-10-21",
@@ -72,7 +174,7 @@
       "rating": "AA-",
       "first_turnover": 5.9810131578947,
       "industry": "电子",
-      "source_change": 44.1
+      "source_change": 63
     },
     {
       "date": "2026-10-20",
@@ -85,7 +187,7 @@
       "rating": "AA",
       "first_turnover": 8.54902,
       "industry": "电子",
-      "source_change": 53.901
+      "source_change": 47.3
     },
     {
       "date": "2026-10-19",
@@ -98,7 +200,7 @@
       "rating": "AA-",
       "first_turnover": 8.9246701225259,
       "industry": "国防军工",
-      "source_change": 46.876
+      "source_change": 41.492
     },
     {
       "date": "2026-10-19",
@@ -111,7 +213,7 @@
       "rating": "AA",
       "first_turnover": 6.6233125,
       "industry": "基础化工",
-      "source_change": 32.807
+      "source_change": 23.5
     },
     {
       "date": "2026-10-15",
@@ -124,7 +226,7 @@
       "rating": "AA",
       "first_turnover": 20.085743440233,
       "industry": "汽车",
-      "source_change": 36.711
+      "source_change": 34.989
     },
     {
       "date": "2026-09-29",
@@ -137,7 +239,7 @@
       "rating": "A+",
       "first_turnover": 7.184972972973,
       "industry": "基础化工",
-      "source_change": 46.131
+      "source_change": 42.086
     },
     {
       "date": "2026-09-23",
@@ -306,7 +408,7 @@
       "rating": "AA",
       "first_turnover": 8.6858733333333,
       "industry": "环保",
-      "source_change": 41.666
+      "source_change": 38.562
     },
     {
       "date": "2026-08-13",
@@ -319,7 +421,7 @@
       "rating": "AAA",
       "first_turnover": 6.25195,
       "industry": "公用事业",
-      "source_change": 43.391
+      "source_change": 43.909
     },
     {
       "date": "2026-08-13",
@@ -332,7 +434,7 @@
       "rating": "AA+",
       "first_turnover": 1.9412808997265,
       "industry": "医药生物",
-      "source_change": 73.119
+      "source_change": 56.683
     },
     {
       "date": "2026-08-13",
@@ -345,7 +447,7 @@
       "rating": "AA-",
       "first_turnover": 2.6214210526316,
       "industry": "交通运输",
-      "source_change": 66
+      "source_change": 71.105
     },
     {
       "date": "2026-08-12",
@@ -358,7 +460,7 @@
       "rating": "AA",
       "first_turnover": 3.4631273781482,
       "industry": "环保",
-      "source_change": 72.048
+      "source_change": 48.671
     },
     {
       "date": "2026-07-21",
@@ -377,7 +479,7 @@
       "date": "2026-07-17",
       "code": "118071.SH",
       "name": "华峰转债",
-      "size": 7.4948,
+      "size": 7.49475,
       "first_price": 157.3,
       "first_parity": 110.94549565631,
       "first_premium": 41.781330615966,
@@ -9827,61 +9929,23 @@
   ],
   "pending": [
     {
-      "date": "2026-10-23",
-      "code": "127120.SZ",
-      "name": "千红转债",
-      "size": 10,
-      "industry": "化学制药",
+      "date": "2026-11-12 00:00:00",
+      "code": "111027.SH",
+      "name": "百龙转债",
+      "size": 7.48149,
+      "industry": "化学制品",
       "rating": "AA"
     },
     {
-      "date": "2026-10-20",
-      "code": "127119.SZ",
-      "name": "中鼎转03",
-      "size": 19.2,
-      "industry": "汽车零部件",
-      "rating": "AA+"
-    },
-    {
-      "date": "2026-10-19",
-      "code": "118078.SH",
-      "name": "航亚转债",
-      "size": 6,
-      "industry": "航空装备Ⅱ",
-      "rating": "AA"
-    },
-    {
-      "date": "2026-10-16",
-      "code": "123290.SZ",
-      "name": "申菱转债",
-      "size": 10,
-      "industry": "通用设备",
-      "rating": "AA"
-    },
-    {
-      "date": "2026-10-14",
-      "code": "123289.SZ",
-      "name": "中科转债",
-      "size": 10,
-      "industry": "环境治理",
-      "rating": "AA+"
-    },
-    {
-      "date": "2026-10-13",
-      "code": "127118.SZ",
-      "name": "华纬转债",
-      "size": 5.75,
-      "industry": "汽车零部件",
-      "rating": "AA"
-    },
-    {
-      "date": "2026-09-24",
-      "code": "118077.SH",
-      "name": "莱特转债",
-      "size": 5.24779,
-      "industry": "电子化学品Ⅱ",
-      "rating": "AA"
+      "date": "2026-11-19 00:00:00",
+      "code": "113712.SH",
+      "name": "圣晖转债",
+      "size": 5.5,
+      "industry": "专业工程",
+      "rating": "AA-"
     }
   ],
-  "reference": "htscficc-analysis：仅借鉴视觉布局，未混入宏观指标数据"
+  "reference": "htscficc-analysis：仅借鉴视觉布局，未混入宏观指标数据",
+  "stock_name_missing_codes": [],
+  "stock_name_lookup_warning": ""
 }

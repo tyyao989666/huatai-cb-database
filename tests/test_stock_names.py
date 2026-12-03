@@ -1,4 +1,5 @@
 import csv
+import json
 from pathlib import Path
 import sys
 import unittest
@@ -70,7 +71,11 @@ class StockNamesTest(unittest.TestCase):
         names = read_name_cache(ROOT / "data/stock_names.json")
         with (ROOT / "data/bonds.csv").open(encoding="utf-8-sig") as handle:
             rows = list(csv.DictReader(handle))
-        self.assertEqual(len(rows), 312)
+        metadata = json.loads((ROOT / "data/metadata.json").read_text(encoding="utf-8"))
+        self.assertTrue(rows)
+        self.assertEqual(len(rows), metadata["bond_count"])
+        self.assertEqual(len({row["code"] for row in rows}), len(rows))
+        self.assertEqual(metadata["stock_names_missing"], 0)
         for row in rows:
             self.assertTrue(clean_stock_name(row["stock_name"]), row["code"])
             self.assertEqual(row["stock_name"], names[row["stock_code"]])
